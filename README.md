@@ -72,4 +72,4 @@ streamlit run IsZekasiveKararVermeDashboard.py
 - `IsZekasiveKararVermeDashboard.py` - Streamlit dashboard uygulaması
 - `vgsales.csv` - Video oyunu satış veri seti
 - `IsZekasiveKararVerme.docx` - Veri seti ve karar analizi dokümantasyonu
-- `Video Oyunu Satışları - Karar Destek Dashboard.pdf` - Dashboard ekran görüntüleri (rapor)
+- `screenshots/` - Dashboard ekran görüntüleri
